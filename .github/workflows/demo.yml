@@ -36,5 +36,9 @@ jobs:
     needs: build
     runs-on: ubuntu-latest
     steps:
+      - name: get the build files
+        uses: actions/download-artifacts@v4
+      - name: list the downloaded files
+        run: ls
       - name: Deploy
         run: echo "Deploying..."
