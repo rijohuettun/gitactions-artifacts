@@ -38,6 +38,8 @@ jobs:
     steps:
       - name: get the build files
         uses: actions/download-artifact@v4
+        with:
+          name: dist-files
       - name: list the downloaded files
         run: ls
       - name: Deploy
