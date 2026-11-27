@@ -30,7 +30,7 @@ jobs:
         with:
           name: dist-files
           path: |
-            sourcecode
+            dist
             package.json
   deploy:
     needs: build
