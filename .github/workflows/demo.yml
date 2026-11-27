@@ -41,6 +41,8 @@ jobs:
         with:
           name: dist-files
       - name: list the downloaded files
-        run: ls
+        run: |
+          ls
+          tree
       - name: Deploy
         run: echo "Deploying..."
