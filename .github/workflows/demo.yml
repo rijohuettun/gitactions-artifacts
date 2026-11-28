@@ -11,7 +11,7 @@ jobs:
         uses: actions/checkout@v3
       - name : cache depnedencies
         uses: actions/cache@v4
-        with: |
+        with:
           path: ~/.npm
           key: deps-node-modules${{ hashFiles('**/package-lock.json') }}
       - name: Install dependencies
