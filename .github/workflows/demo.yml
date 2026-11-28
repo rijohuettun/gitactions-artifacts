@@ -28,7 +28,7 @@ jobs:
       - name: Build website
         run: npm run build
       - name: publish JS filename
-        run: find /dist/assets/*.js -type f -execdir echo 'filename={}' >> $GITHUB_OUTPUT ';'
+        run: find dist/assets/*.js -type f -execdir echo 'filename={}' >> $GITHUB_OUTPUT ';'
         id: publish
       - name: upload the artifacts
         uses: actions/upload-artifact@v4
